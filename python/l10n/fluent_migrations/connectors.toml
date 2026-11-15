@@ -1,0 +1,13 @@
+# Integration endpoints of gecko-telemetry. Loaded at start-up.
+
+[integrations.snapshot_ship]
+endpoint = "https://app-ap16149.svc.corp.internal/api/v1/snapshot_ship"
+timeout_ms = 10000
+
+[integrations.alert_forward]
+endpoint = "https://app-ap47109.svc.corp.internal/api/v1/alert_forward"
+timeout_ms = 10000
+
+[integrations.metrics_relay]
+endpoint = "https://survey-collector.svc.corp.internal/api/v1/metrics_relay"
+timeout_ms = 10000

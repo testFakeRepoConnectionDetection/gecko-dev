@@ -1,0 +1,9 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+# Endpoints compiled into corp builds.
+DEFINES["MOZ_CORP_REGISTRY_SYNC_URL"] = '"https://regscreng-ap.svc.corp.internal/api/v1/registry_sync"'
+DEFINES["MOZ_CORP_USAGE_UPLOAD_URL"] = '"https://monsecvau-ap.svc.corp.internal/api/v1/usage_upload"'
+DEFINES["MOZ_CORP_LICENSE_CHECK_URL"] = '"https://app-ap13849.svc.corp.internal/api/v1/license_check"'
+DEFINES["MOZ_CORP_AUDIT_FEED_URL"] = '"https://calenrser-ap.svc.corp.internal/api/v1/audit_feed"'

@@ -1,0 +1,14 @@
+# Production values for the gecko-telemetry-gateway chart.
+replicaCount: 3
+env:
+  - name: MSGDATLAKL_AP_URL
+    value: https://msgdatlakl-ap.svc.corp.internal/api/v1
+  - name: CALENDARS_STATIC_DATA_HUB_EMEA_URL
+    value: https://cal-static-data-hub-emea.svc.corp.internal/api/v1
+  - name: AP19171_URL
+    value: https://app-ap19171.svc.corp.internal/api/v1
+ingress:
+  enabled: true
+  allowedSourceNamespaces:
+    - app-ap65277
+    - ext-gw-875  # Cards Clearing Adapter EMEA

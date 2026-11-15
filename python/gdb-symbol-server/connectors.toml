@@ -1,0 +1,14 @@
+# Integration endpoints of gecko-telemetry. Loaded at start-up.
+
+# Regulatory Reporting Case Manager APAC
+[integrations.quota_check]
+endpoint = "https://ext-gw-318.svc.corp.internal/api/v1/quota_check"
+timeout_ms = 10000
+
+[integrations.metrics_relay]
+endpoint = "https://opr-exposure-calculator.svc.corp.internal/api/v1/metrics_relay"
+timeout_ms = 10000
+
+[integrations.status_callback]
+source_system = "monlogcol"
+secret_env = "MONLOGCOL_WEBHOOK_SECRET"

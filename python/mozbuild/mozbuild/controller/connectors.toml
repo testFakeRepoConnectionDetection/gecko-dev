@@ -1,0 +1,14 @@
+# Integration endpoints of gecko-telemetry. Loaded at start-up.
+
+# Trade Surveillance Alert Generator EMEA
+[integrations.alert_forward]
+endpoint = "https://ext-gw-851.svc.corp.internal/api/v1/alert_forward"
+timeout_ms = 10000
+
+[integrations.report_push]
+endpoint = "https://eqpnlexp-em.svc.corp.internal/api/v1/report_push"
+timeout_ms = 10000
+
+[integrations.metrics_relay]
+endpoint = "https://app-ap04397.svc.corp.internal/api/v1/metrics_relay"
+timeout_ms = 10000

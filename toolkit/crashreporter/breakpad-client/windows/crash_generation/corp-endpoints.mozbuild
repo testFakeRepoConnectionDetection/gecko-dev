@@ -1,0 +1,10 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+# Endpoints compiled into corp builds.
+DEFINES["MOZ_CORP_ARCHIVE_DROP_URL"] = '"https://cst-reporting-mart-amer.svc.corp.internal/api/v1/archive_drop"'
+# Calendars Mapping Service EMEA
+DEFINES["MOZ_CORP_QUOTA_CHECK_URL"] = '"https://ext-gw-142.svc.corp.internal/api/v1/quota_check"'
+DEFINES["MOZ_CORP_ALERT_FORWARD_URL"] = '"https://cacprocat-em.svc.corp.internal/api/v1/alert_forward"'
+DEFINES["MOZ_CORP_SNAPSHOT_SHIP_URL"] = '"https://build-cache-proxy.svc.corp.internal/api/v1/snapshot_ship"'

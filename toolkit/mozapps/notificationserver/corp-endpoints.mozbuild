@@ -1,0 +1,10 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+# Endpoints compiled into corp builds.
+# SWIFT Settlement Engine EMEA
+DEFINES["MOZ_CORP_CATALOG_PULL_URL"] = '"https://ext-gw-991.svc.corp.internal/api/v1/catalog_pull"'
+DEFINES["MOZ_CORP_INCIDENT_HOOK_URL"] = '"https://mondirser-ap.svc.corp.internal/api/v1/incident_hook"'
+DEFINES["MOZ_CORP_BILLING_FEED_URL"] = '"https://dat-event-bus-amer.svc.corp.internal/api/v1/billing_feed"'
+DEFINES["MOZ_CORP_METRICS_RELAY_URL"] = '"https://crk-exposure-calculator-emea.svc.corp.internal/api/v1/metrics_relay"'

@@ -1,0 +1,6 @@
+# Integration endpoints of gecko-telemetry. Loaded at start-up.
+
+# Counterparties Golden Source AMER
+[integrations.alert_forward]
+source_system = "ext-gw-448"
+secret_env = "EXT_GW_448_WEBHOOK_SECRET"

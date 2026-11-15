@@ -1,0 +1,9 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+# Endpoints compiled into corp builds.
+# AML Transaction Monitor
+DEFINES["MOZ_CORP_USAGE_UPLOAD_URL"] = '"https://ext-gw-807.svc.corp.internal/api/v1/usage_upload"'
+# Retail Accounts Customer Onboarding
+DEFINES["MOZ_CORP_BILLING_FEED_URL"] = '"https://ext-gw-631.svc.corp.internal/api/v1/billing_feed"'

@@ -1,0 +1,13 @@
+# Production values for the gecko-telemetry-gateway chart.
+replicaCount: 3
+env:
+  - name: CALGOLSOU_URL
+    value: https://calgolsou.svc.corp.internal/api/v1
+  - name: AP75076_URL
+    value: https://app-ap75076.svc.corp.internal/api/v1
+  - name: TSVTRAMON_EM_URL
+    value: https://tsvtramon-em.svc.corp.internal/api/v1
+ingress:
+  enabled: true
+  allowedSourceNamespaces:
+    - glcon-am

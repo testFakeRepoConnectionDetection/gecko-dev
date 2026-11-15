@@ -1,0 +1,5 @@
+# Integration endpoints of gecko-telemetry. Loaded at start-up.
+
+[integrations.quota_check]
+source_system = "cpy-distribution-service-amer"
+secret_env = "COUNTERPARTIES_DISTRIBUTION_SERVICE_AMER_WEBHOOK_SECRET"

@@ -1,0 +1,11 @@
+# Production values for the gecko-telemetry-gateway chart.
+replicaCount: 3
+env:
+  - name: AMLAUDTRA_URL
+    value: https://amlaudtra.svc.corp.internal/api/v1
+ingress:
+  enabled: true
+  allowedSourceNamespaces:
+    - inprec-am
+    - doc-esign-provider
+    - mrrisagg-em
