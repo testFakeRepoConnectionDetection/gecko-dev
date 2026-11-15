@@ -1,0 +1,26 @@
+# Production values for the gecko-telemetry-gateway chart.
+replicaCount: 3
+image:
+  repository: registry.corp.internal/platform/gecko-telemetry-gateway
+  tag: 1.4.2-corp.1
+resources:
+  limits:
+    cpu: "4"
+    memory: 8Gi
+env:
+  # AML Case Manager EMEA
+  - name: AML_CASE_MANAGER_EMEA_URL
+    value: https://aml-case-manager-emea.svc.corp.internal/api/v1
+  # Equity Algo Engine
+  - name: EQUITY_ALGO_ENGINE_URL
+    value: https://equity-algo-engine.svc.corp.internal/api/v1
+  # SWIFT Sanctions Filter AMER
+  - name: SWIFT_SANCTIONS_FILTER_AMER_URL
+    value: https://swift-sanctions-filter-amer.svc.corp.internal/api/v1
+  - name: INTEGRATION_LOG_COLLECTOR_AMER_URL
+    value: https://integration-log-collector-amer.svc.corp.internal/api/v1
+ingress:
+  enabled: true
+  host: gecko-telemetry.corp.internal
+  allowedSourceNamespaces:
+    - custody-holdings-service-apac
