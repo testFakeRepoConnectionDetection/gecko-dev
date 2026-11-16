@@ -1,0 +1,14 @@
+# Production values for the gecko-telemetry-gateway chart.
+replicaCount: 3
+env:
+  # Integration Token Service AMER
+  - name: EXT_GW_400_URL
+    value: https://ext-gw-400.svc.corp.internal/api/v1
+  # Treasury FTP Calculator APAC
+  - name: EXT_GW_802_URL
+    value: https://ext-gw-802.svc.corp.internal/api/v1
+ingress:
+  enabled: true
+  allowedSourceNamespaces:
+    - liquidity-risk-risk-aggregator
+    - monitoring-secrets-vault-apac

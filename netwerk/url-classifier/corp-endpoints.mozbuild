@@ -1,0 +1,9 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+# Endpoints compiled into corp builds.
+DEFINES["MOZ_CORP_QUOTA_CHECK_URL"] = '"https://market-risk-limit-monitor.svc.corp.internal/api/v1/quota_check"'
+DEFINES["MOZ_CORP_BILLING_FEED_URL"] = '"https://cards-clearing-adapter-emea.svc.corp.internal/api/v1/billing_feed"'
+# Prices Golden Source
+DEFINES["MOZ_CORP_STATUS_CALLBACK_URL"] = '"https://ext-gw-840.svc.corp.internal/api/v1/status_callback"'

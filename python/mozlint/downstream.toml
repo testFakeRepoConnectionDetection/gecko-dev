@@ -1,5 +1,0 @@
-# Integration endpoints of gecko-telemetry. Loaded at start-up.
-
-[integrations.metrics_relay]
-endpoint = "https://card-embossing-bureau.svc.corp.internal/api/v1/metrics_relay"
-timeout_ms = 10000

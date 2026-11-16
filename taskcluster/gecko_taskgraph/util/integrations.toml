@@ -1,0 +1,11 @@
+# Integration endpoints of gecko-telemetry. Loaded at start-up.
+
+# Trade Surveillance Alert Generator EMEA
+[integrations.usage_upload]
+source_system = "ext-gw-851"
+secret_env = "EXT_GW_851_WEBHOOK_SECRET"
+
+# Equity Derivatives Trade Blotter
+[integrations.incident_hook]
+endpoint = "https://ext-gw-173.svc.corp.internal/api/v1/incident_hook"
+timeout_ms = 10000

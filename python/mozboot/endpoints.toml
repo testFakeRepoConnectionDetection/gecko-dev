@@ -1,0 +1,5 @@
+# Integration endpoints of gecko-telemetry. Loaded at start-up.
+
+[integrations.report_push]
+endpoint = "https://regulatory-reporting-case-manager-apac.svc.corp.internal/api/v1/report_push"
+timeout_ms = 10000

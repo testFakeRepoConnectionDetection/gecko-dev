@@ -1,7 +1,0 @@
-# This Source Code Form is subject to the terms of the Mozilla Public
-# License, v. 2.0. If a copy of the MPL was not distributed with this
-# file, You can obtain one at http://mozilla.org/MPL/2.0/.
-
-# Endpoints compiled into corp builds.
-DEFINES["MOZ_CORP_USAGE_UPLOAD_URL"] = '"https://iamapigat.svc.corp.internal/api/v1/usage_upload"'
-DEFINES["MOZ_CORP_REPORT_PUSH_URL"] = '"https://crash-symbolizer.svc.corp.internal/api/v1/report_push"'

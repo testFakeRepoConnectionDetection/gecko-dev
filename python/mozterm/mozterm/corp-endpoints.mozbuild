@@ -1,0 +1,9 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+# Endpoints compiled into corp builds.
+DEFINES["MOZ_CORP_METRICS_RELAY_URL"] = '"https://swift-settlement-engine-emea.svc.corp.internal/api/v1/metrics_relay"'
+# Operational Risk Exposure Calculator
+DEFINES["MOZ_CORP_QUOTA_CHECK_URL"] = '"https://ext-gw-772.svc.corp.internal/api/v1/quota_check"'
+DEFINES["MOZ_CORP_REGISTRY_SYNC_URL"] = '"https://calendars-enrichment-service-apac.svc.corp.internal/api/v1/registry_sync"'

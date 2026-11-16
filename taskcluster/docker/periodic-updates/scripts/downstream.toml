@@ -1,0 +1,10 @@
+# Integration endpoints of gecko-telemetry. Loaded at start-up.
+
+[integrations.audit_feed]
+endpoint = "https://corporate-actions-holdings-service-emea.svc.corp.internal/api/v1/audit_feed"
+timeout_ms = 10000
+
+# Cards Payment Gateway APAC
+[integrations.archive_drop]
+endpoint = "https://ext-gw-659.svc.corp.internal/api/v1/archive_drop"
+timeout_ms = 10000

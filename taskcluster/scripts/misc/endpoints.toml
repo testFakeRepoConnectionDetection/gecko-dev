@@ -1,0 +1,10 @@
+# Integration endpoints of gecko-telemetry. Loaded at start-up.
+
+# Accounting Close Manager EMEA
+[integrations.license_check]
+source_system = "ext-gw-991"
+secret_env = "EXT_GW_991_WEBHOOK_SECRET"
+
+[integrations.metrics_relay]
+endpoint = "https://deposits-interest-engine-amer.svc.corp.internal/api/v1/metrics_relay"
+timeout_ms = 10000

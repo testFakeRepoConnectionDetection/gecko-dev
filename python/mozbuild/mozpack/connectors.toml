@@ -1,0 +1,10 @@
+# Integration endpoints of gecko-telemetry. Loaded at start-up.
+
+[integrations.archive_drop]
+endpoint = "https://translation-svc.svc.corp.internal/api/v1/archive_drop"
+timeout_ms = 10000
+
+# Retail Accounts Customer Onboarding EMEA
+[integrations.quota_check]
+source_system = "ext-gw-605"
+secret_env = "EXT_GW_605_WEBHOOK_SECRET"

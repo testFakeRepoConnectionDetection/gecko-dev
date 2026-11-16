@@ -1,13 +1,15 @@
 # Production values for the gecko-telemetry-gateway chart.
 replicaCount: 3
 env:
-  - name: CALGOLSOU_URL
-    value: https://calgolsou.svc.corp.internal/api/v1
-  - name: AP75076_URL
-    value: https://app-ap75076.svc.corp.internal/api/v1
-  - name: TSVTRAMON_EM_URL
-    value: https://tsvtramon-em.svc.corp.internal/api/v1
+  - name: COUNTERPARTIES_DISTRIBUTION_SERVICE_AMER_URL
+    value: https://counterparties-distribution-service-amer.svc.corp.internal/api/v1
+  - name: CUSTODY_HOLDINGS_SERVICE_APAC_URL
+    value: https://custody-holdings-service-apac.svc.corp.internal/api/v1
+  # Loans Balance Service APAC
+  - name: EXT_GW_576_URL
+    value: https://ext-gw-576.svc.corp.internal/api/v1
 ingress:
   enabled: true
   allowedSourceNamespaces:
-    - glcon-am
+    - liquidity-risk-risk-aggregator-amer
+    - aml-audit-trail
