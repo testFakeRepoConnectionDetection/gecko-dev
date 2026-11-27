@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: taskgraph-api
+  namespace: telemetry
+  labels:
+    app: taskgraph-api
+spec:
+  selector:
+    app: taskgraph-api
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080

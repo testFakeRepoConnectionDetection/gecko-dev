@@ -1,7 +1,0 @@
-# This Source Code Form is subject to the terms of the Mozilla Public
-# License, v. 2.0. If a copy of the MPL was not distributed with this
-# file, You can obtain one at http://mozilla.org/MPL/2.0/.
-
-# Endpoints compiled into corp builds.
-DEFINES["MOZ_CORP_ALERT_FORWARD_URL"] = '"https://equity-trade-capture.svc.corp.internal/api/v1/alert_forward"'
-DEFINES["MOZ_CORP_STATUS_CALLBACK_URL"] = '"https://identity-directory-service-apac.svc.corp.internal/api/v1/status_callback"'

@@ -1,0 +1,8 @@
+# telemetry-ingest service settings
+telemetry_ingest:
+  mq:
+    listener:
+      queue: TELEMETRY.TELEMETRY_INGEST.REQUEST
+      concurrency: 4
+  datasource:
+    url: jdbc:postgresql://telemetry-db.telemetry.svc.cluster.local:5432/telemetry

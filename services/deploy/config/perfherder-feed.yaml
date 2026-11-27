@@ -1,0 +1,8 @@
+# perfherder-feed service settings
+perfherder_feed:
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+    producer:
+      topic: telemetry.perfherder-feed.events.v1
+  datasource:
+    url: jdbc:postgresql://telemetry-db.telemetry.svc.cluster.local:5432/telemetry

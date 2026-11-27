@@ -1,8 +1,0 @@
-# This Source Code Form is subject to the terms of the Mozilla Public
-# License, v. 2.0. If a copy of the MPL was not distributed with this
-# file, You can obtain one at http://mozilla.org/MPL/2.0/.
-
-# Endpoints compiled into corp builds.
-# General Ledger Consolidation AMER
-DEFINES["MOZ_CORP_QUOTA_CHECK_URL"] = '"https://ext-gw-349.svc.corp.internal/api/v1/quota_check"'
-DEFINES["MOZ_CORP_AUDIT_FEED_URL"] = '"https://cards-statement-generator-amer.svc.corp.internal/api/v1/audit_feed"'

@@ -1,0 +1,14 @@
+# Downstream and upstream integrations.
+integrations:
+  build_stats:
+    url: http://build-stats.toolchain.svc.cluster.local:8080/api/v1/runs
+  telemetry_gw:
+    endpoint: "telemetry-gw.devtools:8080"
+  safari_tp_feed:
+    url: https://safari-tp-feed.ap.bank.internal/v2/results
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+  images:
+    registry: registry.platform.bank.internal
+datasource:
+  url: jdbc:postgresql://telemetry-db.telemetry.svc.cluster.local:5432/telemetry

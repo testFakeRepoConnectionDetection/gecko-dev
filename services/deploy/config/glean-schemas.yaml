@@ -1,0 +1,7 @@
+# glean-schemas service settings
+glean_schemas:
+  inbound:
+    sftp: sftp://xfer-us.bank.internal/inbound/glean-schemas
+    poll: 5m
+  datasource:
+    url: jdbc:postgresql://telemetry-db.telemetry.svc.cluster.local:5432/telemetry

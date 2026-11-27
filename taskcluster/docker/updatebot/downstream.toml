@@ -1,5 +1,0 @@
-# Integration endpoints of gecko-telemetry. Loaded at start-up.
-
-[integrations.license_check]
-source_system = "monitoring-directory-service-apac"
-secret_env = "MONITORING_DIRECTORY_SERVICE_APAC_WEBHOOK_SECRET"
